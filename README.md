@@ -9,7 +9,6 @@ FinBank — учебное веб-приложение, имитирующее �
 ## Технологический стек
 
 ### Frontend
-- HTML, CSS
 - JavaScript
 - TypeScript
 - React

@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "firstName": "Шургин",
+      "lastName": "Луняра",
+      "phone": "+791923919312",
+      "password": "Ree-7aE-aCb-pR6",
+      "terms": true,
+      "balanse": 4000,
+      "account": 0,
+      "crowns": 0,
+      "id": "uILskuwSmU0"
+    },
+    {
+      "firstName": "Володя",
+      "lastName": "Anisimov",
+      "phone": "+77777777777",
+      "password": "CmU-4Le-nDm-Dm5",
+      "terms": true,
+      "balanse": 371000,
+      "account": 0,
+      "crowns": 0,
+      "id": "6Oki0J4gHkQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

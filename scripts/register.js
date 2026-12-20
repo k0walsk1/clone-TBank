@@ -13,14 +13,17 @@ let URL = "http://localhost:3000/users"
 
 
 // функция отработки и записи данных в обект User
-registrationForm.addEventListener('submit', async function(event) {
+registrationForm.addEventListener('submit', async function (event) {
     event.preventDefault();
     let newUser = {
         firstName: firstName.value,
         lastName: lastName.value,
         phone: phone.value,
         password: password.value,
-        terms: terms.checked
+        terms: terms.checked,
+        balanse: 0,
+        account: 0,
+        crowns: 0,
     }
 
     try {
@@ -34,7 +37,7 @@ registrationForm.addEventListener('submit', async function(event) {
         } else if (Object.values(newUser).some((res) => res === false)) {
             showPopup('Примите условия соглашения!');
         } else {
-            await fetch(URL, {
+            let response = await fetch(URL, {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
@@ -42,9 +45,11 @@ registrationForm.addEventListener('submit', async function(event) {
                 body: JSON.stringify(newUser),
             });
 
-            window.location.href = "index.html"
+            let creatddUser = await response.json()
+
+            window.location.href = `index.html?userId=${creatddUser.id}`
             console.log(response.status);
-console.log(response.ok);
+            console.log(response.ok);
         }
 
     } catch (error) {

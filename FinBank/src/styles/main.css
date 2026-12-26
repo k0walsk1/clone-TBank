@@ -318,7 +318,7 @@ a {
 }
 
 .by-simcard__wrapper {
-    padding-right: 135px;
+    padding-right: 115px;
     color: #fff;
 }
 
@@ -328,13 +328,13 @@ a {
 }
 
 .by-simcard__img {
-    height: 111px;
+    height: 108px;
     margin: 0;
     padding: 0;
 
     position: absolute;
     bottom: 0;
-    left: -66px;
+    left: -55px;
 }
 
 /* Кнопка закрытия */
